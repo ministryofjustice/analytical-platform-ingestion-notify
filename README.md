@@ -23,8 +23,8 @@ Launch a Bash terminal in the container:
 Generally Dependabot does this, but the following command will return the digest:
 
 ```bash
-docker pull --platform linux/amd64 public.ecr.aws/lambda/python:3.14
-docker image inspect --format='{{index .RepoDigests 0}}' public.ecr.aws/lambda/python:3.14
+docker pull --platform linux/amd64 public.ecr.aws/lambda/python:3.15
+docker image inspect --format='{{index .RepoDigests 0}}' public.ecr.aws/lambda/python:3.15
 ```
 
 ## Maintenance
