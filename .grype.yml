@@ -3,33 +3,31 @@
 # https://oss.anchore.com/docs/reference/grype/configuration/
 
 ignore:
-  - vulnerability: CVE-2026-7210
-  # Patched upstream, awaiting base image update - see README on how to check for updates.
-  - vulnerability: ALAS2023-2026-1798
-  # Patched upstream, awaiting base image update - see README on how to check for updates.
-  - vulnerability: ALAS2023-2026-2035
-  # Patched upstream (gawk), awaiting base image update - see README on how to check for updates.
-  - vulnerability: ALAS2023-2026-2028
-  # Patched upstream (glib2), awaiting base image update - see README on how to check for updates.
-  - vulnerability: ALAS2023-2026-1992
-  # Patched upstream (libxml2), awaiting base image update - see README on how to check for updates.
-  - vulnerability: CVE-2026-11940
-  # Python binary CVE, fix requires Python 3.15.0 which is not yet available as a Lambda base image.
-  - vulnerability: CVE-2026-15308
-  # Python binary CVE, fix requires Python 3.15.0 which is not yet available as a Lambda base image.
-  - vulnerability: CVE-2026-11972
-  # Python binary CVE, fix requires Python 3.15.0 which is not yet available as a Lambda base image.
-  - vulnerability: GO-2026-5775
-  # Python binary CVE, fix requires Python 3.14.0b1 which is not yet available as a Lambda base image.
-  - vulnerability: CVE-2026-82049
-  # go-chi/chi CVE in aws-lambda-rie binary, fix requires base image update - see README on how to check for updates.
-  - vulnerability: GO-2026-5777
+  # - vulnerability: CVE-2026-7210
+  # # Patched upstream, awaiting base image update - see README on how to check for updates.
+  # - vulnerability: ALAS2023-2026-1798
+  # # Patched upstream, awaiting base image update - see README on how to check for updates.
+  # - vulnerability: ALAS2023-2026-2035
+  # # Patched upstream (gawk), awaiting base image update - see README on how to check for updates.
+  # - vulnerability: ALAS2023-2026-2028
+  # # Patched upstream (glib2), awaiting base image update - see README on how to check for updates.
+  # - vulnerability: ALAS2023-2026-1992
+  # # Patched upstream (libxml2), awaiting base image update - see README on how to check for updates.
+  # - vulnerability: CVE-2026-11940
+  # # Python binary CVE, fix requires Python 3.15.0 which is not yet available as a Lambda base image.
+  # - vulnerability: CVE-2026-15308
+  # # Python binary CVE, fix requires Python 3.15.0 which is not yet available as a Lambda base image.
+  # - vulnerability: CVE-2026-11972
+  # # Python binary CVE, fix requires Python 3.15.0 which is not yet available as a Lambda base image.
+  # - vulnerability: GO-2026-5775
+  # # Python binary CVE, fix requires Python 3.14.0b1 which is not yet available as a Lambda base image.
+  # - vulnerability: CVE-2026-82049
+  # # go-chi/chi CVE in aws-lambda-rie binary, fix requires base image update - see README on how to check for updates.
+  # - vulnerability: GO-2026-5777
   # Python binary CVE, fixed in Python 3.14.11; awaiting Lambda base image update.
   - vulnerability: CVE-2026-119170
   # Amazon Linux 2023 rpm CVE, fixed in 4.16.1.3-29.amzn2023.0.10; awaiting base image update.
-  - vulnerability: ALAS2023-2026-3430-rpm
-  # Amazon Linux 2023 rpm-libs CVE, fixed in 4.16.1.3-29.amzn2023.0.10; awaiting base image update.
-  - vulnerability: ALAS2023-2026-3430-rpm-libs
+  - vulnerability: ALAS2023-2026-3430
   # Amazon Linux 2023 sqlite-libs CVE, fixed in 3.40.0-1.amzn2023.0.9; awaiting base image update.
-  - vulnerability: ALAS2023-2026-3452-sqlite-libs
+  - vulnerability: ALAS2023-2026-3452
   # go-chi/chi CVE in aws-lambda-rie binary, fix requires base image update - see README on how to check for updates.
